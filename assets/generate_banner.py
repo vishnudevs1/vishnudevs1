@@ -69,14 +69,14 @@ while yy<240:
 order={'b':0,'s':1,'m':2,'h':3,'t':4}
 dots.sort(key=lambda d:order[d[5]])
 out=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Vishnu Kumar, pointillism banner">',
-'<style>.s{animation:tw 3.2s ease-in-out infinite}.s:nth-child(3n){animation-delay:1.1s}.s:nth-child(3n+1){animation-delay:2.2s}@keyframes tw{0%,100%{opacity:1}50%{opacity:.2}}.t{animation:in 1.6s ease-out both}@keyframes in{from{opacity:0}to{opacity:1}}</style>',
+'<style>.s{animation:tw 3.2s ease-in-out infinite}.s:nth-child(3n){animation-delay:1.1s}.s:nth-child(3n+1){animation-delay:2.2s}@keyframes tw{0%,100%{opacity:1}50%{opacity:.2}}</style>',
 f'<rect width="{W}" height="{H}" rx="18" fill="#080a20"/>','<g>']
 for x,y,r,c,o,k in dots:
     cls={'s':' class="s"'}.get(k,'')
     op='' if o>=0.99 else f' fill-opacity="{o:.2f}"'
     out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r:.1f}" fill="{hexc(c)}"{op}{cls}/>')
 out.append('</g>')
-out.append(f'<text x="{W//2}" y="288" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" letter-spacing="3" fill="#e8e6ff" class="t">full-stack · web3 · hackathon builder</text>')
+out.append(f'<text x="{W//2}" y="288" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" letter-spacing="3" fill="#e8e6ff">full-stack · web3 · hackathon builder</text>')
 out.append('</svg>')
 open(__import__('os').path.join(__import__('os').path.dirname(__file__),'banner.svg'),'w').write('\n'.join(out))
 print(len(dots))
