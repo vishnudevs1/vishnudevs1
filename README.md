@@ -1,4 +1,8 @@
-<h1 align="center">Hi, I'm Vishnu 👋</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Vishnu Kumar, pointillism banner" width="100%" />
+</p>
+
+<h3 align="center">Hi, I'm Vishnu 👋</h3>
 
 <p align="center">
   <b>Full-stack &amp; Web3 developer.</b> I build products end to end, from Solidity contracts to the Next.js apps people actually use.
