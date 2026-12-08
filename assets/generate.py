@@ -191,6 +191,17 @@ def sun(x, y, r=5, color=INK):
     return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{color}"/><path d="{rays}" stroke="{color}" stroke-width="1.6" stroke-linecap="round"/>'
 
 
+def birds(flock):
+    out = []
+    for x, y, scale, delay in flock:
+        w, h = 22 * scale, 9 * scale
+        wing = f'M{-w:.1f} 0Q{-w / 2:.1f} {-h:.1f} 0 0Q{w / 2:.1f} {-h:.1f} {w:.1f} 0'
+        out.append(f'<g transform="translate({x} {y})"><g class="fly" style="animation-delay:-{delay * 9:.1f}s">'
+                   f'<g class="flap" style="animation-delay:-{delay:.2f}s"><path d="{wing}" fill="none" stroke="{INK}" '
+                   f'stroke-width="{2.6 * scale:.1f}" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>')
+    return out
+
+
 def svg(w, h, body, label, style=''):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}">'
             f'<style>{style}</style>' + '\n'.join(flush(body)) + '</svg>\n')
@@ -198,7 +209,10 @@ def svg(w, h, body, label, style=''):
 
 ANIM = ('.bob{animation:bob 6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-10px)}}'
         '.drift{animation:drift 14s ease-in-out infinite}@keyframes drift{50%{transform:translateX(18px)}}'
-        '.spin{animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}')
+        '.spin{animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}'
+        '.fly{animation:fly 9s ease-in-out infinite}@keyframes fly{50%{transform:translate(26px,-8px)}}'
+        '.flap{transform-box:fill-box;transform-origin:center;animation:flap 0.9s ease-in-out infinite}'
+        '@keyframes flap{50%{transform:scaleY(-0.6)}}')
 
 
 def sky(rng, x, y, w, h, rx, top=(124, 165, 222), bottom=(190, 212, 240), n=650):
@@ -230,8 +244,7 @@ def banner():
                shade=(176, 192, 222))
     b.append('</g>')
     # nav, like Edge City's header
-    mark = island(random.Random(3), 66, 56, 52, mono=(20, 27, 52), simple=True)
-    b += ['<g opacity="0.9">'] + mark + ['</g>']
+    b += birds([(84, 64, 1.3, 0.0), (146, 44, 1.0, 0.35), (176, 86, 0.85, 0.7)])
     for label, x in [('PROJECTS', 956), ('STACK', 1066), ('CONTACT', 1150)]:
         b.append(text(label, 'medium', 15, x, 70, fill=INK, tracking=0.6, opacity=0.72))
     # headline
