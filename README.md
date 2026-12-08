@@ -38,5 +38,3 @@ Open to collaborations, hackathon teams and full-stack or Web3 roles. The fastes
 <p align="center">
   <img src="assets/footer.svg" alt="The best way to build the future is to ship it." width="100%" />
 </p>
-
-<sub>Art is generated as pointillism SVG by <a href="assets/generate.py">assets/generate.py</a>, inspired by <a href="https://www.edgecity.live">Edge City</a>.</sub>
