@@ -23,7 +23,7 @@
 | :-- | :-- | :-- |
 | [**Tenor**](https://github.com/vishnudevs1/tenor) · [live](https://tenor-tau-beryl.vercel.app) | Prop firm that can't trade against you: simulated evaluations priced from a real order book, then real capital on Arc venues. | Next.js, TypeScript, viem, Postgres, Solidity (Foundry) |
 | [**HemoArrive**](https://github.com/vishnudevs1/HemoArrive) | Splits a blood request across hospitals and blood banks, with live delivery tracking and smart re-routing on a map. | React, TypeScript, Vite, Leaflet, Vitest |
-| [**SFI**](https://github.com/vishnudevs1/sfi) · [live](https://sfi-ten.vercel.app) | Soulbound tokens that carry your social identity, mintable and updatable on Base Sepolia. | Solidity, Hardhat, RainbowKit, IPFS |
+| [**SFI**](https://github.com/vishnudevs1/sfi) | Soulbound tokens that carry your social identity, mintable and updatable on Base Sepolia. | Solidity, Hardhat, RainbowKit, IPFS |
 | [**GRC-20 D-Mail**](https://github.com/vishnudevs1/ETHGlobal) | Wallet-to-wallet mail with onchain reputation attached to every sender, built at ETHGlobal. | Next.js, XMTP, Hypergraph |
 
 ### Tech stack
