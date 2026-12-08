@@ -29,7 +29,7 @@
 ### Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,vite,solidity,postgres,supabase,mysql,vercel,git,github,linux&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, Tailwind CSS, Vite, Solidity, PostgreSQL, Supabase, MySQL, Vercel, Git, GitHub, Linux" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,vite,solidity,postgres,supabase,mysql,vercel,git,github&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, Tailwind CSS, Vite, Solidity, PostgreSQL, Supabase, MySQL, Vercel, Git, GitHub" />
 </p>
 
 ### Let's connect
